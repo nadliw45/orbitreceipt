@@ -1,0 +1,13 @@
+{
+  "tx_hash": "d017399a76833a4bf1d11ed75e11c5e938cc942612bbba798162a482f379dd04",
+  "checks": {
+    "transaction_successful": true,
+    "memo_is_receipt_hash": true,
+    "destination_matches": true,
+    "amount_matches": true,
+    "asset_is_native_xlm": true
+  },
+  "verified": true,
+  "ledger": 6436024,
+  "created_at": "2026-12-25T13:02:59Z"
+}

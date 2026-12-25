@@ -1,0 +1,8 @@
+{
+  "service": "indonesian-translation-review",
+  "deliverable_sha256": "a6e8f45fbe07b386b2f45d2335a9b612592746f7083b750f7f093d1a9312e7d4",
+  "amount_xlm": "0.1000000",
+  "seller": "GCXR6BIX73YHRNYVC6W5FBWZAZEEQIRDBEJXFBEO3KKIFYFYVTKNSHRV",
+  "buyer": "GBV7LI3QJPX3OSEJLYNC5ROLLAPHAZDFZVKP7VYKIPNFGBKDAJTOKRZK",
+  "network": "stellar-testnet"
+}
